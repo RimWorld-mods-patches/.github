@@ -37,8 +37,7 @@ Apache-2.0 repositories:
 - `LICENSE` is the Apache License 2.0 text, verbatim. Its APPENDIX (`Copyright [yyyy] [name of
   copyright owner]`) stays as it is: it explains how to write a file header, it is not a form.
 - `NOTICE` holds the copyright line naming the people who wrote the code, for example
-  `Copyright 2026 Alexey Nikitin and Roman Golovin`, and any
-  third-party attributions.
+  `Copyright 2026 Alexey Nikitin and Roman Golovin`, and any third-party attributions.
 - New source files start with an SPDX header and no copyright line, for example
   `// SPDX-License-Identifier: Apache-2.0`. The copyright lives in `NOTICE`.
 
@@ -79,7 +78,7 @@ What holds in any case:
 
 Third-party code that a repository vendors or downloads keeps its own license. The repository lists
 it in a third-party notices file (`THIRD-PARTY-NOTICES.txt`) and never ships a dependency whose
-license forbids it (for example RIMAPI, GPL-3.0, is only downloaded at build time).
+license forbids it (for example RIMAPI, GPL-3.0, is never embedded: it is downloaded at build or run time).
 
 ## RimWorld content
 
