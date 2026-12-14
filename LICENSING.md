@@ -67,12 +67,11 @@ What holds in any case:
   Apache-2.0, unless its author says otherwise.
 - A pull request we open to an upstream project is contributed under that project's license.
 
-**Pending decision:** the rule for outside contributors is one of
-
-1. Developer Certificate of Origin: every commit carries a `Signed-off-by:` line (`git commit -s`)
-   certifying https://developercertificate.org/.
-2. Inbound = outbound: each repository's `CONTRIBUTING.md` says that a contribution is accepted
-   under that repository's license.
+Outside contributions are **inbound = outbound**: a contribution is accepted under the license of
+the repository it is made to, and its author keeps the copyright in what they wrote. GitHub's Terms
+of Service (section D.6) say the same for any repository with a license, so contributors sign nothing
+and commits need no `Signed-off-by:` line. Each repository's `CONTRIBUTING.md`, or this
+organization's default one, states the rule.
 
 ## Third-party code
 
