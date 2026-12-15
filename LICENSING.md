@@ -9,7 +9,7 @@ not legal advice.
 A GitHub organization is not a legal person and cannot hold copyright. Copyright lines name people
 by their legal names:
 
-- Alexey Nikitin (GitHub `M-r-A`)
+- Aleksei Nikitin (GitHub `M-r-A`)
 - Roman Golovin (GitHub `romangr`, commits as `roman_gr`)
 
 A handle may follow a name in parentheses, but never stands alone. License and notice files carry
@@ -37,12 +37,12 @@ Apache-2.0 repositories:
 - `LICENSE` is the Apache License 2.0 text, verbatim. Its APPENDIX (`Copyright [yyyy] [name of
   copyright owner]`) stays as it is: it explains how to write a file header, it is not a form.
 - `NOTICE` holds the copyright line naming the people who wrote the code, for example
-  `Copyright 2026 Alexey Nikitin and Roman Golovin`, and any third-party attributions.
+  `Copyright 2026 Aleksei Nikitin and Roman Golovin`, and any third-party attributions.
 - New source files start with an SPDX header and no copyright line, for example
   `// SPDX-License-Identifier: Apache-2.0`. The copyright lives in `NOTICE`.
 
 MIT repositories: `LICENSE` holds the copyright line naming the people who wrote the code, for
-example `Copyright (c) 2026 Alexey Nikitin, Roman Golovin`. SPDX headers are not required.
+example `Copyright (c) 2026 Aleksei Nikitin, Roman Golovin`. SPDX headers are not required.
 
 ## Forks
 
@@ -51,7 +51,7 @@ A fork keeps the upstream license.
 - Every upstream notice stays byte for byte: never remove or edit an upstream copyright line.
   Upstream contributors keep their copyright.
 - MIT forks (Multiplayer, Multiplayer-Compatibility, Project-RimFactory-Revived): add our line
-  under the upstream ones, for our changes: `Copyright (c) 2026 Alexey Nikitin, Roman Golovin`.
+  under the upstream ones, for our changes: `Copyright (c) 2026 Aleksei Nikitin, Roman Golovin`.
 - CC BY-NC-SA 4.0 forks (GeologicalLandforms): our changes stay under CC BY-NC-SA 4.0
   (ShareAlike). The repository credits the licensor, states that the material was modified, and
   is not used commercially. It cannot be relicensed to MIT or Apache-2.0.
